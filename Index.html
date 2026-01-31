@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Valentine</title>
+
+<style>
+body {
+background: #ffdde1;
+font-family: Arial;
+text-align: center;
+padding-top: 60px;
+}
+
+button {
+font-size: 18px;
+padding: 14px 28px;
+border-radius: 12px;
+border: none;
+margin: 10px;
+}
+
+#no {
+position: absolute;
+}
+</style>
+</head>
+
+<body>
+
+<h2>Hey Esther ❤️</h2>
+<h1>Will you be my Valentine?</h1>
+
+<button onclick="yes()">YES</button>
+<button id="no" onmouseover="move()">NO</button>
+
+<script>
+function yes() {
+document.body.innerHTML =
+"<h1>YAY 🎉</h1><p>Esther, you made my day ❤️</p>";
+}
+
+function move() {
+document.getElementById("no").style.left =
+Math.random() * 300 + "px";
+document.getElementById("no").style.top =
+Math.random() * 300 + "px";
+}
+</script>
+
+</body>
+</html>
